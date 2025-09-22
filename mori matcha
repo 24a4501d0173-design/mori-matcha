@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mori Matcha Bot - Iframe Demo</title>
+</head>
+<body>
+  <h2>🟢 Chatbot bằng Iframe (Web Demo cũ)</h2>
+  <p>Cách này có thể bị lỗi bảo mật hoặc không chạy trên một số trình duyệt.</p>
+
+  <iframe height="430" width="350"
+          src="https://bot.dialogflow.com/77cf6f94-367d-4d04-b526-4d1a0aacadf4">
+  </iframe>
+</body>
+</html>
